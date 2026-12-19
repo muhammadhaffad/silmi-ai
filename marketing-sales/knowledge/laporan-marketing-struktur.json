@@ -1,0 +1,837 @@
+{
+  "spreadsheetId": "1SAQwQmwhoph2P6pY2KCk-9K3n3CO-cE7N8LvgNFwU1Q",
+  "title": "TEST LAPORAN SALES",
+  "locale": "en_US",
+  "timeZone": "Asia/Jakarta",
+  "sheets": [
+    {
+      "gid": "0",
+      "title": "(LAPORAN SELVI) - OMSET",
+      "grid": {
+        "rowCount": 996,
+        "columnCount": 29
+      },
+      "merges": []
+    },
+    {
+      "gid": "841156468",
+      "title": "Copy of (LAPORAN SELVI) - OMSET",
+      "grid": {
+        "rowCount": 997,
+        "columnCount": 31,
+        "frozenRowCount": 3
+      },
+      "merges": [
+        {
+          "sheetId": 841156468,
+          "startRowIndex": 0,
+          "endRowIndex": 1,
+          "startColumnIndex": 14,
+          "endColumnIndex": 16
+        },
+        {
+          "sheetId": 841156468,
+          "startRowIndex": 0,
+          "endRowIndex": 1,
+          "startColumnIndex": 17,
+          "endColumnIndex": 19
+        }
+      ]
+    },
+    {
+      "gid": "27687287",
+      "title": "(LAPORAN SELVI) - PROGRAM",
+      "grid": {
+        "rowCount": 999,
+        "columnCount": 30
+      },
+      "merges": [
+        {
+          "sheetId": 27687287,
+          "startRowIndex": 0,
+          "endRowIndex": 1,
+          "startColumnIndex": 0,
+          "endColumnIndex": 11
+        }
+      ]
+    },
+    {
+      "gid": "1887877984",
+      "title": "Copy of (LAPORAN SELVI) - PROGRAM",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 23,
+        "frozenRowCount": 3
+      },
+      "merges": [
+        {
+          "sheetId": 1887877984,
+          "startRowIndex": 0,
+          "endRowIndex": 1,
+          "startColumnIndex": 14,
+          "endColumnIndex": 16
+        },
+        {
+          "sheetId": 1887877984,
+          "startRowIndex": 0,
+          "endRowIndex": 1,
+          "startColumnIndex": 17,
+          "endColumnIndex": 19
+        }
+      ]
+    },
+    {
+      "gid": "1117783370",
+      "title": "(LAPORAN SELVI) - PENJUALAN MODEL BARU",
+      "grid": {
+        "rowCount": 997,
+        "columnCount": 27
+      },
+      "merges": [
+        {
+          "sheetId": 1117783370,
+          "startRowIndex": 0,
+          "endRowIndex": 1,
+          "startColumnIndex": 1,
+          "endColumnIndex": 10
+        }
+      ]
+    },
+    {
+      "gid": "488578625",
+      "title": "Copy of (LAPORAN SELVI) - PENJUALAN MODEL BARU",
+      "grid": {
+        "rowCount": 998,
+        "columnCount": 27,
+        "frozenRowCount": 3
+      },
+      "merges": [
+        {
+          "sheetId": 488578625,
+          "startRowIndex": 0,
+          "endRowIndex": 1,
+          "startColumnIndex": 13,
+          "endColumnIndex": 15
+        },
+        {
+          "sheetId": 488578625,
+          "startRowIndex": 0,
+          "endRowIndex": 1,
+          "startColumnIndex": 16,
+          "endColumnIndex": 18
+        }
+      ]
+    },
+    {
+      "gid": "1812358078",
+      "title": "(LAPORAN SELVI) - TK SILMI GALLERY CANVASING",
+      "grid": {
+        "rowCount": 1001,
+        "columnCount": 22,
+        "frozenRowCount": 3
+      },
+      "merges": [
+        {
+          "sheetId": 1812358078,
+          "startRowIndex": 1,
+          "endRowIndex": 2,
+          "startColumnIndex": 0,
+          "endColumnIndex": 4
+        },
+        {
+          "sheetId": 1812358078,
+          "startRowIndex": 1,
+          "endRowIndex": 2,
+          "startColumnIndex": 8,
+          "endColumnIndex": 11
+        }
+      ]
+    },
+    {
+      "gid": "1050651405",
+      "title": "(LAPORAN SELVI) - TK SILMI GALLERY KONSINYASI",
+      "grid": {
+        "rowCount": 998,
+        "columnCount": 19
+      },
+      "merges": [
+        {
+          "sheetId": 1050651405,
+          "startRowIndex": 0,
+          "endRowIndex": 1,
+          "startColumnIndex": 0,
+          "endColumnIndex": 4
+        }
+      ]
+    },
+    {
+      "gid": "190762219",
+      "title": "(LAPORAN SELVI) - TOKO BREAKDOWN TARGET",
+      "grid": {
+        "rowCount": 1001,
+        "columnCount": 29,
+        "frozenRowCount": 2,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": []
+    },
+    {
+      "gid": "1846488191",
+      "title": "Input Target - (LAPORAN SELVI) -- TOKO BREAKDOWN TARGET",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26,
+        "frozenRowCount": 5,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": [
+        {
+          "sheetId": 1846488191,
+          "startRowIndex": 2,
+          "endRowIndex": 3,
+          "startColumnIndex": 1,
+          "endColumnIndex": 3
+        }
+      ]
+    },
+    {
+      "gid": "1057549566",
+      "title": "Laporan Target - (LAPORAN SELVI) -- TOKO BREAKDOWN TARGET",
+      "grid": {
+        "rowCount": 5005,
+        "columnCount": 26,
+        "frozenRowCount": 5,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": [
+        {
+          "sheetId": 1057549566,
+          "startRowIndex": 2,
+          "endRowIndex": 3,
+          "startColumnIndex": 1,
+          "endColumnIndex": 3
+        },
+        {
+          "sheetId": 1057549566,
+          "startRowIndex": 2,
+          "endRowIndex": 3,
+          "startColumnIndex": 4,
+          "endColumnIndex": 6
+        },
+        {
+          "sheetId": 1057549566,
+          "startRowIndex": 2,
+          "endRowIndex": 3,
+          "startColumnIndex": 7,
+          "endColumnIndex": 9
+        }
+      ]
+    },
+    {
+      "gid": "647922216",
+      "title": "Data Raw - (LAPORAN SELVI) -- TOKO BREAKDOWN TARGET",
+      "grid": {
+        "rowCount": 966,
+        "columnCount": 26,
+        "frozenRowCount": 1,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": []
+    },
+    {
+      "gid": "384644731",
+      "title": "(LAPORAN EMIL) - BREAKDOWN TARGET COPY",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 29,
+        "frozenRowCount": 1,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": []
+    },
+    {
+      "gid": "2141105441",
+      "title": "(LAPORAN EMIL) - POIN BOOSTER",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26
+      },
+      "merges": [
+        {
+          "sheetId": 2141105441,
+          "startRowIndex": 0,
+          "endRowIndex": 1,
+          "startColumnIndex": 2,
+          "endColumnIndex": 6
+        }
+      ]
+    },
+    {
+      "gid": "1828223244",
+      "title": "Input Target - (LAPORAN EMIL) - BREAKDOWN TARGET",
+      "grid": {
+        "rowCount": 3000,
+        "columnCount": 26,
+        "frozenRowCount": 5,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": [
+        {
+          "sheetId": 1828223244,
+          "startRowIndex": 2,
+          "endRowIndex": 3,
+          "startColumnIndex": 1,
+          "endColumnIndex": 3
+        }
+      ]
+    },
+    {
+      "gid": "300834592",
+      "title": "Laporan Target - (LAPORAN EMIL) - BREAKDOWN TARGET",
+      "grid": {
+        "rowCount": 5005,
+        "columnCount": 26,
+        "frozenRowCount": 5,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": [
+        {
+          "sheetId": 300834592,
+          "startRowIndex": 2,
+          "endRowIndex": 3,
+          "startColumnIndex": 1,
+          "endColumnIndex": 3
+        },
+        {
+          "sheetId": 300834592,
+          "startRowIndex": 2,
+          "endRowIndex": 3,
+          "startColumnIndex": 4,
+          "endColumnIndex": 6
+        },
+        {
+          "sheetId": 300834592,
+          "startRowIndex": 2,
+          "endRowIndex": 3,
+          "startColumnIndex": 7,
+          "endColumnIndex": 9
+        }
+      ]
+    },
+    {
+      "gid": "1426427025",
+      "title": "Data Raw - (LAPORAN EMIL) - BREAKDOWN TARGET",
+      "grid": {
+        "rowCount": 966,
+        "columnCount": 26,
+        "frozenRowCount": 1,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": []
+    },
+    {
+      "gid": "861500012",
+      "title": "(LAPORAN EMIL)  - POIN BOOSTER",
+      "grid": {
+        "rowCount": 2002,
+        "columnCount": 26,
+        "frozenRowCount": 3
+      },
+      "merges": []
+    },
+    {
+      "gid": "440312520",
+      "title": "(LAPORAN EMIL) - POIN BULANAN",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26
+      },
+      "merges": [
+        {
+          "sheetId": 440312520,
+          "startRowIndex": 0,
+          "endRowIndex": 1,
+          "startColumnIndex": 2,
+          "endColumnIndex": 6
+        }
+      ]
+    },
+    {
+      "gid": "1431987840",
+      "title": "(LAPORAN EMIL)  - POIN BULANAN",
+      "grid": {
+        "rowCount": 2002,
+        "columnCount": 26
+      },
+      "merges": []
+    },
+    {
+      "gid": "465483729",
+      "title": "(LAPORAN NIKMAH) - RINCIAN HASIL PER AKUN",
+      "grid": {
+        "rowCount": 995,
+        "columnCount": 27,
+        "frozenRowCount": 1
+      },
+      "merges": []
+    },
+    {
+      "gid": "16192075",
+      "title": "Copy of (LAPORAN NIKMAH) - RINCIAN HASIL PER AKUN",
+      "grid": {
+        "rowCount": 998,
+        "columnCount": 50,
+        "frozenRowCount": 4
+      },
+      "merges": []
+    },
+    {
+      "gid": "1645327772",
+      "title": "(LAPORAN NIKMAH) - PERFORMA TOKO",
+      "grid": {
+        "rowCount": 996,
+        "columnCount": 30
+      },
+      "merges": []
+    },
+    {
+      "gid": "579606125",
+      "title": "(LAPORAN NIKMAH) - LEADS LANDING PAGE",
+      "grid": {
+        "rowCount": 999,
+        "columnCount": 27,
+        "frozenRowCount": 2
+      },
+      "merges": [
+        {
+          "sheetId": 579606125,
+          "startRowIndex": 0,
+          "endRowIndex": 1,
+          "startColumnIndex": 0,
+          "endColumnIndex": 5
+        }
+      ]
+    },
+    {
+      "gid": "870631327",
+      "title": "(LAPORAN NIKMAH) - ANALISA PRODUK PER TOKO",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26
+      },
+      "merges": [
+        {
+          "sheetId": 870631327,
+          "startRowIndex": 0,
+          "endRowIndex": 2,
+          "startColumnIndex": 0,
+          "endColumnIndex": 7
+        },
+        {
+          "sheetId": 870631327,
+          "startRowIndex": 3,
+          "endRowIndex": 18,
+          "startColumnIndex": 6,
+          "endColumnIndex": 7
+        },
+        {
+          "sheetId": 870631327,
+          "startRowIndex": 20,
+          "endRowIndex": 22,
+          "startColumnIndex": 0,
+          "endColumnIndex": 7
+        },
+        {
+          "sheetId": 870631327,
+          "startRowIndex": 23,
+          "endRowIndex": 38,
+          "startColumnIndex": 6,
+          "endColumnIndex": 7
+        },
+        {
+          "sheetId": 870631327,
+          "startRowIndex": 40,
+          "endRowIndex": 42,
+          "startColumnIndex": 0,
+          "endColumnIndex": 7
+        },
+        {
+          "sheetId": 870631327,
+          "startRowIndex": 43,
+          "endRowIndex": 58,
+          "startColumnIndex": 6,
+          "endColumnIndex": 7
+        },
+        {
+          "sheetId": 870631327,
+          "startRowIndex": 60,
+          "endRowIndex": 62,
+          "startColumnIndex": 0,
+          "endColumnIndex": 7
+        },
+        {
+          "sheetId": 870631327,
+          "startRowIndex": 63,
+          "endRowIndex": 78,
+          "startColumnIndex": 6,
+          "endColumnIndex": 7
+        }
+      ]
+    },
+    {
+      "gid": "104697132",
+      "title": "(LAPORAN NIKMAH) - RINGKASAN HASIL LIVE",
+      "grid": {
+        "rowCount": 1012,
+        "columnCount": 26
+      },
+      "merges": [
+        {
+          "sheetId": 104697132,
+          "startRowIndex": 1,
+          "endRowIndex": 2,
+          "startColumnIndex": 7,
+          "endColumnIndex": 13
+        },
+        {
+          "sheetId": 104697132,
+          "startRowIndex": 2,
+          "endRowIndex": 7,
+          "startColumnIndex": 0,
+          "endColumnIndex": 1
+        },
+        {
+          "sheetId": 104697132,
+          "startRowIndex": 2,
+          "endRowIndex": 32,
+          "startColumnIndex": 7,
+          "endColumnIndex": 13
+        },
+        {
+          "sheetId": 104697132,
+          "startRowIndex": 7,
+          "endRowIndex": 13,
+          "startColumnIndex": 0,
+          "endColumnIndex": 1
+        },
+        {
+          "sheetId": 104697132,
+          "startRowIndex": 13,
+          "endRowIndex": 19,
+          "startColumnIndex": 0,
+          "endColumnIndex": 1
+        },
+        {
+          "sheetId": 104697132,
+          "startRowIndex": 19,
+          "endRowIndex": 25,
+          "startColumnIndex": 0,
+          "endColumnIndex": 1
+        },
+        {
+          "sheetId": 104697132,
+          "startRowIndex": 25,
+          "endRowIndex": 31,
+          "startColumnIndex": 0,
+          "endColumnIndex": 1
+        }
+      ]
+    },
+    {
+      "gid": "1427791897",
+      "title": "(LAPORAN NIKMAH) - RINCIAN LIVE",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26
+      },
+      "merges": []
+    },
+    {
+      "gid": "931846803",
+      "title": "(LAPORAN NIKMAH) - RINGKASAN PERFORMA TOKO SHOPEE",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26
+      },
+      "merges": [
+        {
+          "sheetId": 931846803,
+          "startRowIndex": 1,
+          "endRowIndex": 2,
+          "startColumnIndex": 5,
+          "endColumnIndex": 11
+        },
+        {
+          "sheetId": 931846803,
+          "startRowIndex": 2,
+          "endRowIndex": 8,
+          "startColumnIndex": 0,
+          "endColumnIndex": 1
+        },
+        {
+          "sheetId": 931846803,
+          "startRowIndex": 2,
+          "endRowIndex": 23,
+          "startColumnIndex": 5,
+          "endColumnIndex": 11
+        },
+        {
+          "sheetId": 931846803,
+          "startRowIndex": 8,
+          "endRowIndex": 15,
+          "startColumnIndex": 0,
+          "endColumnIndex": 1
+        },
+        {
+          "sheetId": 931846803,
+          "startRowIndex": 15,
+          "endRowIndex": 22,
+          "startColumnIndex": 0,
+          "endColumnIndex": 1
+        }
+      ]
+    },
+    {
+      "gid": "1103548115",
+      "title": "(LAPORAN NIKMAH) - RINCIAN PER TOKO SHOPEE",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26
+      },
+      "merges": [
+        {
+          "sheetId": 1103548115,
+          "startRowIndex": 0,
+          "endRowIndex": 1,
+          "startColumnIndex": 1,
+          "endColumnIndex": 3
+        },
+        {
+          "sheetId": 1103548115,
+          "startRowIndex": 0,
+          "endRowIndex": 1,
+          "startColumnIndex": 3,
+          "endColumnIndex": 5
+        },
+        {
+          "sheetId": 1103548115,
+          "startRowIndex": 0,
+          "endRowIndex": 1,
+          "startColumnIndex": 5,
+          "endColumnIndex": 7
+        }
+      ]
+    },
+    {
+      "gid": "305136770",
+      "title": "(LAPORAN NIKMAH) -- RINCIAN PER TOKO SHOPEE",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26,
+        "frozenRowCount": 5
+      },
+      "merges": []
+    },
+    {
+      "gid": "1371747465",
+      "title": "(LAPORAN NIKMAH) -- ANALISA PRODUK PER TOKO",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26
+      },
+      "merges": [
+        {
+          "sheetId": 1371747465,
+          "startRowIndex": 0,
+          "endRowIndex": 2,
+          "startColumnIndex": 0,
+          "endColumnIndex": 6
+        }
+      ]
+    },
+    {
+      "gid": "497408270",
+      "title": "(LAPORAN NIKMAH) - RINGKASAN PERFORMA TOKO TIK TOK",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26
+      },
+      "merges": [
+        {
+          "sheetId": 497408270,
+          "startRowIndex": 1,
+          "endRowIndex": 2,
+          "startColumnIndex": 6,
+          "endColumnIndex": 9
+        },
+        {
+          "sheetId": 497408270,
+          "startRowIndex": 1,
+          "endRowIndex": 2,
+          "startColumnIndex": 9,
+          "endColumnIndex": 12
+        },
+        {
+          "sheetId": 497408270,
+          "startRowIndex": 1,
+          "endRowIndex": 2,
+          "startColumnIndex": 12,
+          "endColumnIndex": 17
+        },
+        {
+          "sheetId": 497408270,
+          "startRowIndex": 2,
+          "endRowIndex": 24,
+          "startColumnIndex": 12,
+          "endColumnIndex": 17
+        },
+        {
+          "sheetId": 497408270,
+          "startRowIndex": 3,
+          "endRowIndex": 9,
+          "startColumnIndex": 0,
+          "endColumnIndex": 1
+        },
+        {
+          "sheetId": 497408270,
+          "startRowIndex": 9,
+          "endRowIndex": 16,
+          "startColumnIndex": 0,
+          "endColumnIndex": 1
+        },
+        {
+          "sheetId": 497408270,
+          "startRowIndex": 16,
+          "endRowIndex": 23,
+          "startColumnIndex": 0,
+          "endColumnIndex": 1
+        }
+      ]
+    },
+    {
+      "gid": "1552741197",
+      "title": "(LAPORAN NIKMAH) - DATA AFFILIATE",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26
+      },
+      "merges": []
+    },
+    {
+      "gid": "873952326",
+      "title": "(LAPORAN NIKMAH) penjualan_produk",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 25,
+        "frozenRowCount": 1,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": []
+    },
+    {
+      "gid": "1842247725",
+      "title": "(LAPORAN NIKMAH) shopee_harian",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26,
+        "frozenRowCount": 1,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": []
+    },
+    {
+      "gid": "517239789",
+      "title": "(LAPORAN NIKMAH) live_harian",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26,
+        "frozenRowCount": 1,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": []
+    },
+    {
+      "gid": "1824464287",
+      "title": "(LAPORAN NIKMAH) tiktok_harian",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26,
+        "frozenRowCount": 1,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": []
+    },
+    {
+      "gid": "1330896963",
+      "title": "(LAPORAN NIKMAH) tiktok_video",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26,
+        "frozenRowCount": 1,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": []
+    },
+    {
+      "gid": "1009950355",
+      "title": "(LAPORAN NIKMAH) shopee_rekap",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26,
+        "frozenRowCount": 1,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": []
+    },
+    {
+      "gid": "352619569",
+      "title": "(LAPORAN NIKMAH) analisa",
+      "grid": {
+        "rowCount": 1000,
+        "columnCount": 26,
+        "frozenRowCount": 1,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": []
+    },
+    {
+      "gid": "1264049692",
+      "title": "Hitung - (LAPORAN SELVI) -- TOKO BREAKDOWN TARGET",
+      "grid": {
+        "rowCount": 5005,
+        "columnCount": 26,
+        "frozenRowCount": 5,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": []
+    },
+    {
+      "gid": "199422295",
+      "title": "Hitung - (LAPORAN EMIL) - BREAKDOWN TARGET",
+      "grid": {
+        "rowCount": 5005,
+        "columnCount": 26,
+        "frozenRowCount": 5,
+        "rowGroupControlAfter": true,
+        "columnGroupControlAfter": true
+      },
+      "merges": []
+    }
+  ]
+}

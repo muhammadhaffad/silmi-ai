@@ -1,0 +1,55 @@
+
+# ============================
+# Node.js
+# ============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================
+# Environment & Credentials
+# ============================
+.env
+.env.*
+!.env.example
+
+/mcp-sheets/credentials/*
+!/mcp-sheets/credentials/.gitkeep
+
+.mcp-z/
+tokens.json
+
+# ============================
+# Logs
+# ============================
+logs/
+*.log
+
+# ============================
+# Python
+# ============================
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ============================
+# Temporary Files
+# ============================
+tmp/
+temp/
+*.tmp
+
+# ============================
+# IDE
+# ============================
+.vscode/
+.idea/
+
+# ============================
+# Operating System
+# ============================
+.DS_Store
+Thumbs.db
+Desktop.ini
