@@ -1,7 +1,7 @@
 
 param(
     [Parameter(Mandatory = $true)]
-    [ValidateSet("marketing-sales", "production-control")]
+    [ValidateSet("marketing-sales", "production-control", "ppic")]
     [string]$Profile
 )
 
@@ -12,6 +12,7 @@ $Root = Split-Path -Parent $PSScriptRoot
 $Ports = @{
     "marketing-sales"    = 9004
     "production-control" = 9005
+    "ppic" = 9006
 }
 
 $Port = $Ports[$Profile]

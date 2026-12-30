@@ -1,7 +1,8 @@
 
 $Profiles = @(
     "marketing-sales",
-    "production-control"
+    "production-control",
+    "ppic"
 )
 
 $Script = Join-Path $PSScriptRoot "start.ps1"

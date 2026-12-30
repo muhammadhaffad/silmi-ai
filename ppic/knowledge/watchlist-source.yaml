@@ -1,0 +1,11 @@
+spreadsheet_id: "1IrW_-2RxjJMdPwaUr12vc3V5_xwmNTOZQWS4Gp3vGSs"
+sheet_name: "Monitoring Stok"
+range: "A:B"
+header_row: 1
+
+watchlist_format: "descriptive"
+monitor_mode: "restock"
+
+sheets_server: "mcp-sheets"
+sheets_read_tool: null
+ppic_server: "silmi_ppic"

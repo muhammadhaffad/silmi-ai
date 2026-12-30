@@ -1,0 +1,111 @@
+{
+  "started_at": "2026-12-28T11:09:34+07:00",
+  "source_rows": {
+    "2": "semua silmi family semua warna ukuran s, m, l, xl",
+    "3": "semua inayah semua warna ukuran s, m, l, xl, 2xl",
+    "4": "semua elvira",
+    "5": "semua ayumi"
+  },
+  "resolved_models": {
+    "silmi family": 208,
+    "inayah": 190,
+    "elvira": 228,
+    "ayumi": 222
+  },
+  "response_files": [
+    "call_d3ee2f292a3e4d14b33c8a5677fa724a.txt",
+    "call_2b93330e97c34b7ebf4ef82ed4a923aa.txt",
+    "call_5469f9214f604d80af383c75e0219763.txt",
+    "call_c8eeaa7146554229b7c5b7227a9b37ee.txt",
+    "call_8421c81083c44e1db233637645d5216c.txt"
+  ],
+  "alias_check": {
+    "model": 190,
+    "query": "2XL",
+    "status": "no_relevant_sku"
+  },
+  "summary": {
+    "coverage": [
+      {
+        "model": "SILMI FAMILY",
+        "read": 337,
+        "total": 337
+      },
+      {
+        "model": "INAYAH",
+        "read": 193,
+        "total": 193
+      },
+      {
+        "model": "ELVIRA",
+        "read": 49,
+        "total": 49
+      },
+      {
+        "model": "AYUMI",
+        "read": 43,
+        "total": 43
+      }
+    ],
+    "catalog_unique": 622,
+    "selected_unique": 250,
+    "selected_by_model": {
+      "208": 98,
+      "190": 60,
+      "228": 49,
+      "222": 43
+    },
+    "status": {
+      "HABIS": 3,
+      "BELUM_TERVERIFIKASI": 53,
+      "TIDAK_ADA_RIWAYAT_PENJUALAN": 127,
+      "AMAN": 64,
+      "MONITORING": 1,
+      "KRITIS": 2
+    },
+    "qty": 5,
+    "undecided": 180,
+    "invalid_sales": 13,
+    "null_stock": 40,
+    "external_duplication": 0,
+    "inbound_risk": 0,
+    "actions": [
+      [
+        "Gamis dewasa — INAYAH FAMILY PATTERN MILK PG125 M",
+        "0",
+        "1 (perhitungan)",
+        "Restock 1 pcs — habis"
+      ],
+      [
+        "Gamis dewasa — SILMI FAMILY COKSU 02 L",
+        "0",
+        "1 (perhitungan)",
+        "Restock 1 pcs — habis"
+      ],
+      [
+        "Koko Dewasa — SILMI FAMILY COKSU 02 L",
+        "0",
+        "1 (perhitungan)",
+        "Restock 1 pcs — habis"
+      ],
+      [
+        "Gamis dewasa — AYUMI DRESS BEIGE L",
+        "1",
+        "1 (perhitungan)",
+        "Tinjau segera — kritis; sistem menyarankan 0 pcs, periksa kondisi stok/penjualan sebelum produksi"
+      ],
+      [
+        "Gamis dewasa — ELVIRA DRESS ASH BLACK S",
+        "1",
+        "3 (perhitungan)",
+        "Restock 2 pcs — kritis"
+      ],
+      [
+        "Koko Dewasa — INAYAH FAMILY PATTERN MILK 02 XL",
+        "19",
+        "18 (perhitungan)",
+        "Pantau; belum perlu restock"
+      ]
+    ]
+  }
+}
