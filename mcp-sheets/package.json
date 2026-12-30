@@ -1,13 +1,14 @@
 {
   "name": "mcp-sheets",
   "version": "1.0.0",
-  "description": "",
+  "description": "MCP Sheets launcher lintas Windows dan Ubuntu",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start:marketing-sales": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/start.ps1 marketing-sales",
-    "start:production-control": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/start.ps1 production-control",
-    "start": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/start-all.ps1"
+    "start": "node scripts/start.js",
+    "start:all": "node scripts/start.js all",
+    "start:marketing-sales": "node scripts/start.js marketing-sales",
+    "start:production-control": "node scripts/start.js production-control",
+    "start:ppic": "node scripts/start.js ppic"
   },
   "keywords": [],
   "author": "",
@@ -15,5 +16,8 @@
   "type": "commonjs",
   "dependencies": {
     "@mcp-z/mcp-sheets": "^2.6.6"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }
